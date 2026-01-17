@@ -1,0 +1,12 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="movie_catalog">
+    <output-path>$PROJECT_DIR$/out/artifacts/movie_catalog</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="MovieCatalog.main" />
+        </element>
+      </element>
+    </root>
+  </artifact>
+</component>
